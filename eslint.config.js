@@ -1,9 +1,3 @@
-// @ts-check
-import antfu from '@antfu/eslint-config'
+import config from '@niaoyoo/eslint-config'
 
-export default antfu(
-  { },
-  {
-    rules: {},
-  },
-)
+export default config()
