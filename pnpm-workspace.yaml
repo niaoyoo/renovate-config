@@ -1,7 +1,13 @@
+minimumReleaseAgeExclude:
+  - renovate@45.30.3
+
+# npm 镜像源
+registry: https://registry.npmmirror.com
+# 依赖提升到根 node_modules（兼容幽灵依赖）
+shamefullyHoist: true
+
 allowBuilds:
   core-js-pure: false
   dtrace-provider: false
   protobufjs: false
   re2: true
-minimumReleaseAgeExclude:
-  - renovate@45.30.3
