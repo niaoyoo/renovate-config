@@ -1,5 +1,6 @@
 minimumReleaseAgeExclude:
-  - renovate@45.30.3
+  - renovate@45.44.2
+  - '@renovatebot/base-image@14.16.10'
 
 # npm 镜像源
 registry: https://registry.npmmirror.com
