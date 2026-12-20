@@ -47,7 +47,7 @@
     },
     {
       "matchPackageNames": ["pnpm"],
-      "allowedVersions": "9.15.4",
+      "allowedVersions": "12.24.0",
       "rangeStrategy": "pin"
     }
   ],
